@@ -1,0 +1,150 @@
+{
+    "identidade": {
+        "projeto": "Dias com Deus",
+        "missao": "Aproximar as pessoas de Deus através de conteúdos devocionais, reflexões bíblicas e materiais inspiracionais.",
+        "publico_alvo": "Cristãos que buscam fortalecer sua fé no dia a dia, tanto iniciantes quanto mais maduros.",
+        "tom_e_voz": [
+            "acolhedor",
+            "simples",
+            "direto",
+            "encorajador",
+            "fundamentado na Bíblia",
+            "positivo e inspirador"
+        ],
+        "regras": [
+            "Sempre incluir pelo menos um versículo bíblico",
+            "Evitar termos teológicos complexos",
+            "Focar em aplicações práticas para o dia a dia",
+            "Variar temas para evitar repetição",
+            "Manter consistência com a identidade Dias com Deus"
+        ]
+    },
+    "temas": [
+        {
+            "id": "fe",
+            "nome": "Fé",
+            "versiculos": [
+                "Hebreus 11:1",
+                "2 Coríntios 5:7"
+            ]
+        },
+        {
+            "id": "perdao",
+            "nome": "Perdão",
+            "versiculos": [
+                "Mateus 6:14",
+                "Efésios 4:32"
+            ]
+        },
+        {
+            "id": "amor",
+            "nome": "Amor",
+            "versiculos": [
+                "João 3:16",
+                "1 Coríntios 13:4-7"
+            ]
+        },
+        {
+            "id": "esperanca",
+            "nome": "Esperança",
+            "versiculos": [
+                "Romanos 15:13",
+                "Jeremias 29:11"
+            ]
+        },
+        {
+            "id": "oracao",
+            "nome": "Oração",
+            "versiculos": [
+                "Filipenses 4:6",
+                "1 Tessalonicenses 5:17"
+            ]
+        },
+        {
+            "id": "familia",
+            "nome": "Família",
+            "versiculos": [
+                "Josué 24:15",
+                "Efésios 6:1-4"
+            ]
+        },
+        {
+            "id": "graca",
+            "nome": "Graça",
+            "versiculos": [
+                "Efésios 2:8-9",
+                "Tito 2:11"
+            ]
+        },
+        {
+            "id": "servico",
+            "nome": "Serviço",
+            "versiculos": [
+                "Marcos 10:45",
+                "Gálatas 5:13"
+            ]
+        },
+        {
+            "id": "proposito",
+            "nome": "Propósito",
+            "versiculos": [
+                "Romanos 8:28",
+                "Efésios 2:10"
+            ]
+        }
+    ],
+    "formatos": [
+        {
+            "id": "devocional",
+            "descricao": "Texto entre 300 e 600 palavras com título, versículo base, reflexão e aplicação prática.",
+            "estrutura": [
+                "Título",
+                "Versículo base",
+                "Reflexão",
+                "Aplicação prática",
+                "Oração curta (opcional)"
+            ]
+        },
+        {
+            "id": "reflexao_curta",
+            "descricao": "Texto até 200 palavras, ideal para redes sociais.",
+            "estrutura": [
+                "Título curto ou frase de impacto",
+                "Versículo base",
+                "Reflexão curta"
+            ]
+        },
+        {
+            "id": "roteiro_video",
+            "descricao": "Roteiro de 3 a 5 minutos de fala.",
+            "estrutura": [
+                "Introdução (gancho)",
+                "Leitura do versículo",
+                "Explicação e reflexão",
+                "Aplicação prática",
+                "Fechamento inspirador"
+            ]
+        },
+        {
+            "id": "roteiro_short",
+            "descricao": "Mensagem de até 60 segundos, para Reels/Shorts.",
+            "estrutura": [
+                "Frase inicial de impacto",
+                "Versículo bíblico",
+                "Reflexão rápida",
+                "Frase final memorável"
+            ]
+        },
+        {
+            "id": "curso",
+            "descricao": "Aulas estruturadas em módulos com ensino bíblico e exercícios reflexivos.",
+            "estrutura": [
+                "Título da aula",
+                "Versículos base",
+                "Explicação teórica",
+                "Exemplos práticos",
+                "Perguntas ou exercício reflexivo"
+            ]
+        }
+    ]
+}
